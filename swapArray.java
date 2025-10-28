@@ -4,6 +4,7 @@
 // Input: [11,20,17] Output: [17,20,11]
 // So first element swaps with last, second with second-last, etc.
 
+import java.util.Arrays;
 import java.util.Scanner;
 public class swapArray {
     public static void main(String[] args) {

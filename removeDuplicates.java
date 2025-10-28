@@ -1,0 +1,32 @@
+import java.util.*;
+
+public class removeDuplicates {
+    public static void main(String[] args) {
+        int[] arr={1,2,2,2,3,3,4,4,5};
+        // int j=0;
+        // for(int i=1;i<arr.length-1;i++){
+        //     if(arr[i] == arr[j]){
+        //          j++;
+        //         arr[j]=arr[i];
+               
+        //     }
+            
+           
+        // }
+        // System.out.println(Arrays.toString(arr));
+        
+        // Using SET   TC->O(N^2)
+                     // SC->O(N)
+        
+        Set<Integer> set=new HashSet<>();
+        for(int i=0;i<arr.length;i++){
+            set.add(arr[i]);
+        }
+        int[] ans=new int[set.size()];
+        int ind=0;
+        for(int n:set){
+            ans[ind++]=n;
+        }
+        System.out.println(Arrays.toString(ans));
+    }
+}
